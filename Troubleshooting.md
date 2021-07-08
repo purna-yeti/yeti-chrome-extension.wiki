@@ -8,4 +8,8 @@ If you encountered issues, please do the following 2 steps:
 
 ![reporting errors](https://storage.googleapis.com/yeti-public/asset/debug2_reporting_errors.png)
 
-3. logout and login again 
+3. reload yeti again
+
+![reload yeti](https://storage.googleapis.com/yeti-public/asset/debug3_reload_yeti.png)
+
+4. logout and login yeti again (let me know if this still have issues)
